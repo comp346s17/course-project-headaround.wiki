@@ -1,0 +1,68 @@
+Headaround 
+------A Proposal
+
+Objective
+
+Nowadays there’s no lack of all kinds of social media and connections with people via social media. However, on most social media there’s a grey area, where you “kinda” want to talk to someone, whether it’s for a serious academic conversation or a hearty thank-you note, but because you are not close enough with that person, you find it too awkward to initiate the conversation right away. Headaround addresses this grey area with a classic yet innovative solution: anonymous text. 
+
+Structure and Function
+
+Headaround is a social media platform focused on anonymous, private messaging. 
+Users don’t have timelines, but they do have a profile page with their basic information and profile pictures. Users have newsfeeds, and they can post texts publicly. To help post authors write effective posts, increase viewers’ reading experience and differentiate Headaround with other social media, text posts will have a maximum of 9 lines and 11 words each line. 
+The most important feature, anonymous, private messaging, works as such:
+
+1. User can send anonymous messages to other users, through:
+    a. private messages, which calls for a different design of the chatboxes to not show the sender name, or
+    b. enabling the message to pop up on other users’ newsfeed.
+
+2. The recipient has three chances to guess the sender. He can guess directly on user name or guess on other information such as school or region of the sender.
+
+3. The sender can choose whether to give hints to the recipient to increase or decrease the chance of being guessed.
+
+4. If the recipient guesses it within three guesses, the sender’s name pop up on the chatbox, and recipient can choose to reply. Otherwise the message is erased within 24 hours and there's not gonna be a conversation. 
+Another important feature to implement, if time permitting, is that users should have connections. This can be done by integrating Headaround with Facebook or Wechat and let users import their connections, or enable users to find connections within Headaround, this requires a large base of users and a reliable new-friend-recommendation algorithm. 
+
+Technical Implementation
+
+The structure of the web app is going to be build with Django. There are three kinds of templates: the main page with updated newsfeed, users’ profile pages, and the page linked to the anonymous message body seen in the chatbox. The messaging mechanism works very much like what we are implementing for homework five, I just need to modify it to enable instant texting and responding.
+The message body page consists of text of the message, a dynamic form, and sender’s hints, if any. The form is built with jQuery so that it displays one input box at once. User input is checked against the sender’s username of information with AJAX. When the user guesses right within three attempts, he is redirected to the previous page, and sender name on the chatbox shows up. 
+However, if we can find a way for the anonymous message body to display in the chatbox, and recipient can interact with it in the chatbox, that will significantly enhance user experience. I haven’t thought of a way to implement that yet. 
+The limit in words per line and total lines will be implemented by automatically switch line when more than 8 spaces are checked. 
+
+Development Plan
+
+Apr.6: Come up with a story for each feature, create 2 to 3 wireframes and one digital mockup.
+
+Apr.13: Determine how to implement a chatbox with HTML, as it’s not one of the common elements we’ve encountered. Create modular CSS code according to the mockup. Determine how to implement the message body. 
+
+Apr.20: Complete client-side implementation. 
+
+Apr.23: Understand how to connect front-end with back-end. Add ‘GET’, ‘POST’ methods in HTML code. Come up with all necessary methods in the back-end, and understand relationships between tables on the server. 
+
+Apr.27: Complete server-side implementation. 
+Requested Support
+I’m mostly unsure of how to implement the chatbox, and how to make the interactive message body display in the chatbox. 
+
+Note
+
+The name Headaround is translated from Chinese word “huishou”(回首), which comes from the same stanza as name of widely-used search engine Baidu (百度), which can be translated to “hundreds of times”. The whole stanza is translated as such: 
+
+
+But in the crowd once and again,
+I look for her in vain,
+when all at once I turn my head,
+I find her there where lantern light is dimly shed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
