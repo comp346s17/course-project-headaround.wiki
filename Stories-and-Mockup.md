@@ -1,0 +1,2 @@
+On the menu bar of main page, user can click on Notifications and Username, which generates a drop-down box containing notifications and user profile. User can also click on contacts, which leads him to a **contact page**. The MVP of Headaround won't implement friends, so the user is going to see all registered users.  
+![](https://mail.google.com/mail/u/0/#inbox/15b4656e5228253c?projector=1)
