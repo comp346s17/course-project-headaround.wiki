@@ -1,2 +1,4 @@
 On the menu bar of main page, user can click on Notifications and Username, which generates a drop-down box containing notifications and user profile. User can also click on contacts, which leads him to a **contact page**. The MVP of Headaround won't implement friends, so the user is going to see all registered users.  
-![](https://mail.google.com/mail/u/0/#inbox/15b4656e5228253c?projector=1)
+When the user clicks in the text box to compose a new message, the text box grows longer. Under the text box there's a form where user specifies the recipient, hints, and whether he wants to be anonymous. If the user decides to send message anonymously, it goes to other users' and his own newsfeed. Otherwise it goes to the recipient. The recipient can click on the message body link and see a new page containing the message body and a form where he can guess the sender. 
+
+  
