@@ -3,7 +3,7 @@ On the menu bar of **main page**, user can click on Notifications and Username, 
 When the user clicks in the text box to compose a new message, the text box grows longer. Under the text box there's a form where user specifies the recipient, hints, and whether he wants to be anonymous. If the user decides to send message anonymously, it goes to other users' and his own newsfeed. Otherwise it goes to the recipient. The recipient can click on the message body link and see a **new page** containing the message body and a form where he can guess the sender. If he guesses wrong, he'll be redirected to the main page. Otherwise he'll also be redirected to the main page, but he can start a conversation with the sender via chatbox.
 
 The wireframe and navigation diagram is shown below:
-
+https://drive.google.com/open?id=0B8hXIAJKi9fbTDBXVTJuRG1XcVF2SGJLeWR5WkN3S2VHUUVR
 The mockup of the main page is shown below:
-
+https://drive.google.com/open?id=0B8hXIAJKi9fbZkdrWDl4dF9Sak8tVG9Fa2MyTFJrQkJ0NFVn
   
